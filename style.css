@@ -39,13 +39,13 @@ body {
 }
 
 .parteIzquierda {
-  padding: 50px;
-  padding-right: 100px;
+  padding: 60px;
+  padding-right: 80px;
 }
 
 h1 {
   color: var(--WhiteMainHeadingStats);
-  font-size: 40px;
+  font-size: 38px;
 }
 
 span {
@@ -54,6 +54,7 @@ span {
 
 p {
   margin: 30px 0;
+  margin-right: 25px;
   font-weight: 400;
   color: var(--WhiteMainParagraph);
   line-height: 1.8;
@@ -64,13 +65,26 @@ p {
 }
 
 .estadisticas {
+  margin-right: 10px;
   display: flex;
   justify-content: space-between;
+  margin-top: 50px;
+}
+
+h2{
+  color: var(--WhiteMainHeadingStats);
+  text-transform: uppercase;
+  font-size: 28px;
+  margin-bottom: 15px;
 }
 
 h3 {
   font-family: "Lexend Deca", sans-serif;
   text-transform: uppercase;
+  color: var(--WhiteStatHeading);
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 1.5px;
 }
 
 
