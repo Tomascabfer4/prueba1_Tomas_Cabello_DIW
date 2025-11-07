@@ -26,7 +26,7 @@ body {
   align-items: center;
   font-family: "Inter", sans-serif;
   background-color: var(--Navy950);
-  padding: 0 100px;
+  padding: 0 170px;
 }
 
 .divTotal {
@@ -39,20 +39,41 @@ body {
 }
 
 .parteIzquierda {
-  padding: 40px;
+  padding: 50px;
+  padding-right: 100px;
 }
 
 h1 {
   color: var(--WhiteMainHeadingStats);
+  font-size: 40px;
 }
 
 span {
   color: var(--Purple500);
 }
 
-.imagen-grande {
-  width: 580px;
+p {
+  margin: 30px 0;
+  font-weight: 400;
+  color: var(--WhiteMainParagraph);
+  line-height: 1.8;
 }
+
+.imagen-grande {
+  width: 550px;
+}
+
+.estadisticas {
+  display: flex;
+  justify-content: space-between;
+}
+
+h3 {
+  font-family: "Lexend Deca", sans-serif;
+  text-transform: uppercase;
+}
+
+
 
 /* .parteDerecha {
   padding: 45px;
