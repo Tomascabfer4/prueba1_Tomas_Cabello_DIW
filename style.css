@@ -12,6 +12,7 @@
   --Navy950: hsl(233, 47%, 7%);
   --Blue950: hsl(244, 37%, 16%);
   --Purple500: hsl(277, 64%, 61%);
+  --PurpleTransparency: hsla(277, 91%, 27%, 0.55);
   /* Neutral */
   --WhiteMainHeadingStats: hsl(0, 0%, 100%);
   --WhiteMainParagraph: hsla(0, 0%, 100%, 0.75);
@@ -65,17 +66,20 @@ p {
 }
 
 .estadisticas {
-  margin-right: 10px;
+  margin-right: 60px;
   display: flex;
   justify-content: space-between;
-  margin-top: 50px;
+  margin-top: 65px;
 }
 
 h2{
   color: var(--WhiteMainHeadingStats);
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.mayusculas {
   text-transform: uppercase;
-  font-size: 28px;
-  margin-bottom: 15px;
 }
 
 h3 {
@@ -83,125 +87,19 @@ h3 {
   text-transform: uppercase;
   color: var(--WhiteStatHeading);
   font-weight: 400;
-  font-size: 14px;
+  font-size: 13px;
   letter-spacing: 1.5px;
 }
 
-
-
-/* .parteDerecha {
-  padding: 45px;
-  width: 380px;
+.moradoTransparente {
+    position: relative;
 }
 
-.parteDerecha h3 {
-  font-weight: 500;
-  text-transform: uppercase;
-  font-size: 15px;
-  letter-spacing: 4.5px;
-  color: var(--Grey);
-}
-
-.parteDerecha h1 {
-  font-family: "Fraunces", sans-serif;
-  font-size: 40px;
-  margin: 30px 0;
-  line-height: 1;
-}
-
-p {
-  color: var(--Grey);
-  font-weight: 500;
-  margin-right: 10px;
-  font-size: 16px;
-  line-height: 1.8;
-}
-
-.precios {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
-
-.precios h1 {
-  color: var(--Green500);
-  font-size: 35px;
-}
-
-.precios h3 {
-  letter-spacing: normal;
-  text-decoration: line-through;
-}
-
-button {
-  border: none;
-  border-radius: 8px;
-  background-color: var(--Green500);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  color: var(--White);
-  font-weight: 700;
-  font-family: "Montserrat", sans-serif;
-  height: 55px;
-  width: 100%;
-  gap: 10px;
-  margin-top: 10px;
-  cursor: pointer;
-  transition: background-color 0.3s ease;
-}
-
-button:hover {
-  background-color: var(
-    --Green700
-  ); 
-}
-
-.imagen-perfume {
-  width: 380px;
-}
-
-.imagenBoton {
-  width: 20px;
-}
-
-@media (max-width: 780px) {
-  
-  .divTotal {
-    flex-direction: column; 
-    height: auto; 
-    width: 340px; 
-    margin: 20px 0; 
-  }
-
-  .imagen-perfume {
-    width: 380px; 
+.moradoTransparente::before {
+    content: ''; 
+    position: absolute;
+    width: 100%;
     height: 100%;
-    object-fit: cover; 
-    display: block; 
-  }
+    background-color: var(--PurpleTransparency);
+}
 
-  .parteDerecha {
-    width: 100%; 
-    padding: 25px; 
-  }
-
-  .parteDerecha h1 {
-    font-size: 32px;
-    margin: 20px 0;
-  }
-
-  p {
-    font-size: 14px;
-    line-height: 1.6;
-    margin-right: 0;
-  }
-
-  .precios {
-    margin-bottom: 20px; 
-  }
-
-  button {
-    margin-top: 0;
-  }
-} */
